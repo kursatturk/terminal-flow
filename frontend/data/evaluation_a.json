@@ -1,0 +1,186 @@
+{
+ "clip": "a",
+ "frames": 530,
+ "sample_fps": 8.33,
+ "confidence": 0.3,
+ "labelled_people": 19,
+ "tracks": 19,
+ "tracking": {
+  "iou_0.5": {
+   "precision": 0.9987070080165503,
+   "recall": 0.8461875547765119,
+   "MOTA": 0.8426818580192813,
+   "IDF1": 0.8535167832997272,
+   "id_switches": 11
+  },
+  "iou_0.3": {
+   "precision": 1.0,
+   "recall": 0.8472830850131463,
+   "MOTA": 0.8453111305872042,
+   "IDF1": 0.8547028822203772,
+   "id_switches": 9
+  }
+ },
+ "zones": {
+  "Far corridor": {
+   "average_labelled": 1.6811320754716983,
+   "average_measured": 1.6433962264150943,
+   "mean_abs_error": 0.13962264150943396,
+   "exact_share": 0.8603773584905661,
+   "peak": [
+    3,
+    4
+   ],
+   "entries": [
+    5,
+    6
+   ],
+   "exits": [
+    7,
+    7
+   ],
+   "completed_visits": [
+    5,
+    5
+   ],
+   "median_dwell_s": [
+    15.721599999999995,
+    2.856436457941136
+   ]
+  },
+  "Middle corridor": {
+   "average_labelled": 1.4886792452830189,
+   "average_measured": 1.535849056603774,
+   "mean_abs_error": 0.24339622641509434,
+   "exact_share": 0.7981132075471699,
+   "peak": [
+    5,
+    5
+   ],
+   "entries": [
+    17,
+    19
+   ],
+   "exits": [
+    18,
+    18
+   ],
+   "completed_visits": [
+    17,
+    16
+   ],
+   "median_dwell_s": [
+    4.737324912280698,
+    3.719432558403092
+   ]
+  },
+  "Near corridor": {
+   "average_labelled": 1.9566037735849056,
+   "average_measured": 1.9716981132075475,
+   "mean_abs_error": 0.19245283018867926,
+   "exact_share": 0.8377358490566038,
+   "peak": [
+    6,
+    6
+   ],
+   "entries": [
+    18,
+    20
+   ],
+   "exits": [
+    18,
+    21
+   ],
+   "completed_visits": [
+    17,
+    20
+   ],
+   "median_dwell_s": [
+    7.272668896321072,
+    6.020038625211825
+   ]
+  },
+  "Foreground": {
+   "average_labelled": 2.0301886792452835,
+   "average_measured": 1.8641509433962267,
+   "mean_abs_error": 0.20754716981132076,
+   "exact_share": 0.8320754716981132,
+   "peak": [
+    5,
+    5
+   ],
+   "entries": [
+    8,
+    9
+   ],
+   "exits": [
+    8,
+    9
+   ],
+   "completed_visits": [
+    0,
+    1
+   ],
+   "median_dwell_s": [
+    null,
+    0.9853153967207371
+   ]
+  }
+ },
+ "transitions": [
+  42,
+  47
+ ],
+ "matrix_labelled": [
+  [
+   0,
+   5,
+   0,
+   0
+  ],
+  [
+   4,
+   0,
+   8,
+   0
+  ],
+  [
+   0,
+   11,
+   0,
+   6
+  ],
+  [
+   0,
+   0,
+   8,
+   0
+  ]
+ ],
+ "matrix_measured": [
+  [
+   0,
+   6,
+   0,
+   0
+  ],
+  [
+   4,
+   0,
+   9,
+   0
+  ],
+  [
+   0,
+   12,
+   0,
+   7
+  ],
+  [
+   0,
+   0,
+   9,
+   0
+  ]
+ ]
+}
