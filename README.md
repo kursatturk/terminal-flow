@@ -1,5 +1,7 @@
 # TerminalFlow
 
+[![Tests](https://github.com/kursatturk/terminal-flow/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kursatturk/terminal-flow/actions/workflows/tests.yml)
+
 Computer vision for airport passenger flow analysis. TerminalFlow detects and tracks people in recorded video, measures occupancy and dwell time in zones that you draw, and shows how people move between them. It runs locally on an ordinary CPU.
 
 ![Video Analysis page with three zones on an airport concourse](docs/video-analysis.png)
@@ -52,19 +54,22 @@ To use another port, run `set TERMINALFLOW_PORT=8010` before `start.cmd`. FFmpeg
 
 ```mermaid
 flowchart TB
-    V[Recorded video] --> S[Frame sampling with true timestamps]
-    S --> D[Person detection<br/>pretrained YOLOv10n, ONNX Runtime]
-    D --> R[Camera drift correction<br/>ORB features, RANSAC]
-    R --> T[Tracking<br/>Kalman filter, two-stage association]
-    T --> F[(Stored tracks)]
-    F --> A[Spatial analytics]
-    Z[Zones and alert rules] --> A
-    A --> O[Occupancy, dwell time, alerts]
-    A --> H[Heatmap]
-    A --> M[Transitions, trajectories]
-    O --> U[FastAPI on localhost<br/>browser interface and exports]
-    H --> U
-    M --> U
+    subgraph P["Video processing, runs once per video"]
+        direction LR
+        V[Recorded<br/>video] --> S[Frame<br/>sampling]
+        S --> D[Pretrained<br/>YOLOv10n]
+        D --> R[Camera drift<br/>correction]
+        R --> T[Kalman<br/>tracking]
+    end
+    subgraph A["Spatial analytics, updated when zones change"]
+        direction LR
+        Z[Zones and<br/>alert rules] --> O[Occupancy<br/>and alerts]
+        Z --> W[Dwell<br/>time]
+        Z --> M[Zone<br/>transitions]
+        H[Heatmap and<br/>trajectories]
+    end
+    P -->|stored tracks| A
+    A --> U[FastAPI on localhost:<br/>browser interface and exports]
 ```
 
 Video processing is slow and runs once. Tracks are written to disk frame by frame, so memory use does not grow with video length. The analytics read only the tracks and update at once.
