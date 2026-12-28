@@ -1,0 +1,20 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded by scripts/fetch_assets.py
+models/
+samples/
+
+# Uploads and generated results
+data/
+!frontend/data/
+
+# Tools, editors and system files
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db
