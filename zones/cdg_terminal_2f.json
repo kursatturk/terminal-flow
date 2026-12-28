@@ -1,0 +1,87 @@
+{
+ "format": "terminalflow-zones",
+ "version": 1,
+ "coordinates": "normalised",
+ "video": {
+  "width": 1920,
+  "height": 1080
+ },
+ "zones": [
+  {
+   "id": "z2",
+   "name": "Middle floor, left",
+   "capacity": 5,
+   "color": 1,
+   "points": [
+    [
+     0.06,
+     0.8
+    ],
+    [
+     0.34,
+     0.8
+    ],
+    [
+     0.32,
+     0.885
+    ],
+    [
+     0.055,
+     0.885
+    ]
+   ]
+  },
+  {
+   "id": "z3",
+   "name": "Middle floor, right",
+   "capacity": 5,
+   "color": 2,
+   "points": [
+    [
+     0.34,
+     0.8
+    ],
+    [
+     0.65,
+     0.8
+    ],
+    [
+     0.665,
+     0.885
+    ],
+    [
+     0.32,
+     0.885
+    ]
+   ]
+  },
+  {
+   "id": "z4",
+   "name": "Near floor",
+   "capacity": 5,
+   "color": 3,
+   "points": [
+    [
+     0.055,
+     0.885
+    ],
+    [
+     0.665,
+     0.885
+    ],
+    [
+     0.78,
+     0.97
+    ],
+    [
+     0.8,
+     1.0
+    ],
+    [
+     0.06,
+     1.0
+    ]
+   ]
+  }
+ ]
+}

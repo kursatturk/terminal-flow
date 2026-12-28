@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cdg-terminal-2f",
+    "file": "cdg_terminal_2f.webm",
+    "zones": "cdg_terminal_2f.json",
+    "title": "Airport concourse, Paris CDG Terminal 2F",
+    "place": "Charles de Gaulle Airport, Terminal 2F, France, 2015.",
+    "kind": "Airport",
+    "about": "23 s, handheld. The view drifts by up to 7 % of the frame, so drift correction is on. The dense queue at the back is mostly missed by the detector.",
+    "credit": "ProtoplasmaKid, Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Charles_de_Gaulle_-_Terminal_2F.webm",
+    "settings": {"correct_motion": true}
+  },
+  {
+    "id": "caviar-corridor-a",
+    "file": "caviar_corridor_a.mpg",
+    "zones": "caviar_corridor.json",
+    "title": "Shopping centre corridor A, Lisbon",
+    "place": "Shopping centre in Lisbon, Portugal, 2004. Not an airport.",
+    "kind": "Not an airport",
+    "about": "64 s, fixed camera, low resolution. Hand-labelled, so results can be checked.",
+    "credit": "EC funded CAVIAR project, IST 2001 37540, CC BY-SA",
+    "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA1/",
+    "settings": {}
+  },
+  {
+    "id": "caviar-corridor-b",
+    "file": "caviar_corridor_b.mpg",
+    "zones": "caviar_corridor.json",
+    "title": "Shopping centre corridor B, Lisbon",
+    "place": "Shopping centre in Lisbon, Portugal, 2004. Not an airport.",
+    "kind": "Not an airport",
+    "about": "66 s, same camera as corridor A. Settings were not chosen on it.",
+    "credit": "EC funded CAVIAR project, IST 2001 37540, CC BY-SA",
+    "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA1/",
+    "settings": {}
+  }
+]
