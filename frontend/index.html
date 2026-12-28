@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TerminalFlow</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/B612-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-video" viewBox="0 0 20 20"><path d="M2.5 5h10.5v10H2.5zM13 9l4.5-2.5v7L13 11"/></symbol>
+  <symbol id="i-zones" viewBox="0 0 20 20"><path d="M3 6l7-3 7 5-3 9H5z"/><circle cx="10" cy="10" r="1.4"/></symbol>
+  <symbol id="i-heat" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2"/><circle cx="10" cy="10" r="4.2"/><circle cx="10" cy="10" r="1.2"/></symbol>
+  <symbol id="i-flow" viewBox="0 0 20 20"><path d="M2.5 6h9.5M9 3l3.5 3L9 9M17.500 14H8M11 11l-3.500 3 3.500 3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 20 20"><path d="M4 3h12v14H4zM7 7h6M7 10h6M7 13h3.500"/></symbol>
+  <symbol id="i-play" viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 20 20"><path d="M6 4h3v12H6zM11 4h3v12h-3z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 20 20"><path d="M4 6h12M8 6V3.500h4V6M5.500 6l.8 10.500h7.400L14.500 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 20 20"><path d="M10 16V4M5 9l5-5 5 5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 20 20"><path d="M10 3l8 14H2zM10 8v4M10 14.300v.4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 20 20"><path d="M4 10.500l4 4 8-9"/></symbol>
+  <symbol id="i-down" viewBox="0 0 20 20"><path d="M10 3v9M6 8.500l4 4 4-4M4 16.500h12"/></symbol>
+</svg>
+
+<div class="shell">
+  <aside class="rail">
+    <a class="brand" href="#video"><img src="icon.svg" alt="" width="30" height="30"><span>TerminalFlow</span></a>
+    <nav aria-label="Main">
+      <a href="#video"><svg><use href="#i-video"/></svg>Video Analysis</a>
+      <a href="#zones"><svg><use href="#i-zones"/></svg>Zone Analytics</a>
+      <a href="#heatmap"><svg><use href="#i-heat"/></svg>Heatmap</a>
+      <a href="#flow"><svg><use href="#i-flow"/></svg>Passenger Flow</a>
+      <a href="#method"><svg><use href="#i-book"/></svg>Methodology</a>
+    </nav>
+    <p class="rail-note">Recorded video only. All processing stays on this computer.</p>
+  </aside>
+
+  <div class="main">
+    <header class="head">
+      <div>
+        <h1 id="page-title">Video Analysis</h1>
+        <p id="page-sub" class="muted"></p>
+      </div>
+      <div class="head-actions">
+        <button type="button" class="btn" id="change-video" hidden>Change video</button>
+        <details class="menu" id="export-menu" hidden>
+          <summary class="btn"><svg><use href="#i-down"/></svg>Export</summary>
+          <div class="menu-list" id="export-list"></div>
+        </details>
+      </div>
+    </header>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <section class="dock" id="dock" aria-label="Timeline" hidden>
+    <button type="button" class="dock-play" id="dock-play" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+    <div class="dock-time"><strong id="dock-now">0:00.0</strong><span id="dock-end" class="muted"></span></div>
+    <div class="dock-track" id="dock-track" role="slider" tabindex="0" aria-label="Video time"></div>
+  </section>
+</div>
+<div id="tip" class="tip" hidden></div>
+<noscript>TerminalFlow needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
